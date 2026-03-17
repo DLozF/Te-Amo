@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Hug For You 💗</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Elements Background -->
+    <div class="floating-elements" id="floatingElements"></div>
+
+    <!-- Landing Screen -->
+    <section class="landing-screen" id="landingScreen">
+        <div class="landing-content">
+            <h1 class="main-title">Hola mi chiki</h1>
+            <h2 class="sub-title">Ya se que andas medio triste</h2>
+            <p class="sub-text">Entonces te hice esto</p>
+            <button class="hug-button" id="hugButton">
+                <span>👉</span> Click para un ABRAZOTEE
+            </button>
+        </div>
+    </section>
+
+    <!-- Hug Animation Section -->
+    <section class="hug-section" id="hugSection">
+        <div class="hug-container" id="hugContainer">
+            <!-- Character -->
+            <div class="character paused" id="character">
+                <div class="character-body">
+                    <!-- Face -->
+                    <div class="face" id="face">
+                        <img src="face.png" alt="My face">
+                    </div>
+                    <!-- Torso -->
+                    <div class="torso"></div>
+                    <!-- Arms -->
+                    <div class="pixel-arms">
+                        <div class="arm left-arm" id="leftArm"></div>
+                        <div class="arm right-arm" id="rightArm"></div>
+                    </div>
+                    <!-- Legs -->
+                    <div class="pixel-legs">
+                        <div class="leg"></div>
+                        <div class="leg"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hearts container -->
+            <div class="hearts-container" id="heartsContainer"></div>
+
+            <!-- Messages during hug -->
+            <div class="hug-messages" id="hugMessages">
+                <p class="hug-message" data-delay="1000">I wish I could be with you rn</p>
+                <p class="hug-message" data-delay="3000">Siempre estare por ti</p>
+                <p class="hug-message" data-delay="5000">NUNCA vas a estar sola, nunca ok?</p>
+                <p class="hug-message" data-delay="7000">Te Amo Demasiado mi chiki hermosa</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Message Section -->
+    <section class="message-section" id="messageSection">
+        <div class="message-card">
+            <div class="peony-decoration">🌸</div>
+            <div class="message-content">
+                <p>Para mi niña favorita</p>
+                <p>Estoy super orgulloso de ti</p>
+                <p>Todo los dias estoy super orgulloso de ti y estoy muy agradecido de tenerte en mi vida.</p>
+                <p>Esta bien estar triste y frustrada. Pero quiero que siempre sepas que estoy muy orgullo de ti y de la persona que eres. Espero que siempre sepas que tanto te amo y que siempre te apoyare en todooo. </p>
+                <p>Siempre estare por ti, en las buenas y en las malas, nunca te voy a dejar y nunca nunca nunca vas a estar solo Andrea.</p>
+                <p class="signature">Te amo mi Andrea.</p>
+            </div>
+            <div class="peony-decoration peony-bottom">🌸</div>
+        </div>
+
+        <!-- Flower for you section -->
+        <div class="flower-gift">
+            <p>Una flor para la niña mas hermosa del mundo</p>
+            <span class="big-peony">🌸</span>
+        </div>
+
+        <!-- Replay button -->
+        <button class="replay-button" id="replayButton">
+            Otro Abrazo? 💗
+        </button>
+    </section>
+
+    <!-- Music toggle -->
+    <button class="music-toggle" id="musicToggle" title="Toggle Music">
+        🎵
+    </button>
+
+    <!-- Background music -->
+    <audio id="backgroundMusic" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
